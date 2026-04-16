@@ -1,0 +1,48 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+
+# PyInstaller
+*.spec
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Office temp files
+~$*
+
+# Project caches
+cachedir/
+catboost_info/
+.pytest_cache/
+
+# Data (large / generated)
+data/raw/
+data/models/
+data/db.sqlite
+
+# Config with secrets
+config.yaml
+
+# Byte-compiled
+*.so
+*.dll

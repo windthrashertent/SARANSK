@@ -1,0 +1,22 @@
+database:
+  path: data/db.sqlite
+
+data:
+  raw_dir: data/raw
+  dataset_path: data/dataset.csv
+  models_dir: data/models
+
+vk:
+  token: "YOUR_VK_API_TOKEN"
+  group_id: 0
+
+api:
+  host: 127.0.0.1
+  port: 8000
+
+dashboard:
+  host: 127.0.0.1
+  port: 8050
+
+llm:
+  provider: rule_based
