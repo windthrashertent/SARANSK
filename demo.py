@@ -43,7 +43,7 @@ def main():
                     annotation=f"Аннотация к теме {j+1} дисциплины {subj}",
                     source_url="",
                     file_type="txt",
-                    media_descriptions="[]",
+                    media_descriptions=[],
                     class_type=["лекция", "практика", "лабораторная"][j % 3],
                     is_generated=False,
                 )
